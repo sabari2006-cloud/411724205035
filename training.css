@@ -9,13 +9,24 @@ body{
     font-family: 'Times New Roman', Times, serif;
     font-style: italic;
 } */
+
 img{
-     width: 300px;
-     height: 500px; 
+    height: 500px; 
+     width:400px;
 }
+@media (max-width:600px) {
+    
+
+img{
+    
+    height: 500px;
+    width: auto; 
+}
+}
+
 video{
     height: 1000px;
-
+    width: 1000px;
 }
 ol{
     list-style-type:upper-alpha;
@@ -42,17 +53,31 @@ nav{
     flex-direction: row;
     
 }
+
+@media (min-width:1024px) {
+    nav{
+        display :flex;
+        flex-direction: row;
+        gap:50px;
+    }
+    
+}
 #p1{
     font-style: italic;
 }
 #p2{
     font-style: normal;
 }
-.group{
-        fond-size:xx-large;
-}
+
 .grid{
     display: grid;
     grid-template-columns: 33% 33% 33% ;
+    
+}
+@media (max-width:600px) {
+    .grid{
+        display:grid;
+        grid-template-columns: 33% 33% 335;
+    }
     
 }
