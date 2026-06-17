@@ -33,3 +33,4 @@ first.textContent="Batman"
 document.body.appendChild(first)
 
 first.remove()
+
